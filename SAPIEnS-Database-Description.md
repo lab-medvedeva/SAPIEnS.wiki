@@ -29,6 +29,30 @@ After completing the steps you will get list of transcription factors that have 
 
 <img width="1241" alt="Screenshot 2023-10-21 at 00 24 48" src="https://github.com/lab-medvedeva/SAPIEnS/assets/5366960/af2c5eaa-2ce8-4671-8434-5c9feda20c4d">
 
+## Graph view page
+
+Graph view page shows you the evolution branch between first population. You get list of branches that tested in the evolution graph:
+<img width="1130" alt="Screenshot 2023-10-21 at 00 27 18" src="https://github.com/lab-medvedeva/SAPIEnS/assets/5366960/0c3f58e3-836f-4bcf-bd6d-70c4c7626d32">
+
+We see the database show evolution lineage of Haematopoietic Development. You can reveal the significant transitions between two cell types by selecting the imputation framework and Transcription Factor. For example, we take SCALE + Boruta imputation framework and transcription factor GATA2:
+<img width="1119" alt="Screenshot 2023-10-21 at 00 30 26" src="https://github.com/lab-medvedeva/SAPIEnS/assets/5366960/464af784-80b8-4391-a6dc-c8545366be51">
+
+After pressing the button you will get the results:
+<img width="1172" alt="Screenshot 2023-10-21 at 00 42 32" src="https://github.com/lab-medvedeva/SAPIEnS/assets/5366960/ea201ba7-91a5-4c27-83f3-9237349f54a6">
+
+The graphs shows that differentially significant transition has found between CMP and MEP branches.
+
+## Comparison of Imputation Frameworks
+
+The third feature of our database allows to find transcription factors that are differential only for specific experiment. For example, we need to compare the scOpen and SCALE imputation methods with Boruta preprocessing:
+
+<img width="1154" alt="Screenshot 2023-10-21 at 00 45 37" src="https://github.com/lab-medvedeva/SAPIEnS/assets/5366960/27dc30cc-1033-4c67-b429-d089d08a78f5">
+
+We press the button compare and get the following page:
+
+<img width="1150" alt="Screenshot 2023-10-21 at 00 47 08" src="https://github.com/lab-medvedeva/SAPIEnS/assets/5366960/122da960-442a-430e-af62-4e605cac1fed">
+
+In this page we see a table that shows are whether the transcription factors are significant between each pair of cell types. For example, we see that using scOpen method reveals that GATA1 is significant between Lympho-myeloid Primed Progenitor cells and Haematopoieitic Stem Cells whether SCALE not shows significance. This page can be used to reveal significant transcription factors in the complex evolution.   
 
 
 
