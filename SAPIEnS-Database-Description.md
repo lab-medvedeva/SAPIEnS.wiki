@@ -1,5 +1,8 @@
 # SAPIEnS Database description
 
+## Aims of the SAPIEnSdb development:
+ 
+
 ## List of the datasets
 
 You can find list of available footrpint-based datasets in the base at https://sapiensdb.com/datasets/
